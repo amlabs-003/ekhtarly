@@ -1,0 +1,19 @@
+{
+    "name": "اختارلي",
+    "short_name": "اختارلي",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFF7ED",
+    "theme_color": "#6D28D9",
+    "description": "تطبيق بيحسم القرارات الصغيرة اليومية",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
